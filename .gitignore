@@ -1,0 +1,12 @@
+.idea/
+__pycache__/
+*.pyc
+venv/
+.env
+logs/system.log
+__pycache__/
+*.pyc
+venv/
+.env
+logs/system.log
+
